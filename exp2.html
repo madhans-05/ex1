@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store | 2026</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6;
+             margin: 0; padding: 0; display: grid;
+              grid-template-areas: "header header" "nav nav" "main aside" "footer footer"; 
+              grid-template-columns: 3fr 1fr; 
+              scroll-behavior: smooth; /* Smooth scrolling for anchor links */
+            }
+
+        header { grid-area: header; 
+            background: #2c3e50; color: white; 
+            text-align: center; padding: 1rem; 
+        }
+        nav { grid-area: nav;
+             background: #34495e; 
+             padding: 0.5rem; 
+             position: sticky; top: 0; z-index: 100;
+        }
+        nav ul { list-style: none; 
+            display: flex; 
+            justify-content: center; gap: 20px; 
+            padding: 0; 
+        }
+        nav a { color: white; 
+            text-decoration: none; 
+            font-weight: bold;
+         }
+        main { grid-area: main; 
+            padding: 2rem; 
+        }
+        aside { grid-area: aside;
+             background: #fdf2e9; 
+             padding: 1.5rem; 
+             border-left: 2px solid #e67e22;
+             }
+
+        /* Table Styling */
+        table { width: 100%; border-collapse: collapse; margin: 2rem 0; background: white; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        thead { background: #1abc9c; color: white; }
+        tfoot { background: #ecf0f1; font-weight: bold; }
+        tbody tr:nth-child(even) { background: #f9f9f9; }
+
+        figure { margin: 0 0 1.5rem 0; 
+            border: 1px solid #ddd; 
+            padding: 10px; 
+            border-radius: 8px; 
+            background: #fff;
+         }
+        img { max-width: 100%; 
+            height: auto; 
+            border-radius: 4px; 
+        }
+        figcaption { font-size: 0.9rem; 
+            color: #555; 
+            margin-top: 8px; 
+            font-style: italic; 
+        }
+        article { margin-bottom: 2rem; }
+        footer { 
+            grid-area: footer;
+             background: #2c3e50; 
+             color: white; 
+             text-align: center; 
+             padding: 1rem; 
+            }
+        @media (max-width: 768px) { body { grid-template-areas: "header" "nav" "main" "aside" "footer"; grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Online Shopping Store</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#comparison">Compare</a></li>
+        <li><a href="#offers">Offers</a></li>
+    </ul>
+</nav>
+
+<main>
+    <!-- Anchor Point for Products -->
+    <section id="products">
+        <h2>Available Products</h2>
+        
+        <article>
+            <figure>
+                <img src="headphones.jpg"; width="200px"; height="100px" alt="Product">
+                <figcaption> Wireless Headphones in Midnight Black.</figcaption>
+            </figure>
+            <h3>Wireless Headphones</h3>
+            <p>Price: <strong>₹2,499</strong></p>
+            <p>Experience high-quality sound with 40-hour battery life and advanced noise cancellation technology.</p>
+        </article>
+
+        <article>
+            <figure>
+                <img src="nlaptop.jpg"; width="300px"; height="200px" alt="Product">
+                <figcaption>AI Laptops.</figcaption>
+            </figure>
+            <h3>Laptop</h3>
+            <p>Price: <strong>₹30,999</strong></p>
+            <p>Advanced AI used.</p>
+        </article>
+    </section>
+    <img src="https://via.placeholder.com/200" alt="test">
+
+
+    <!-- Product Comparison Table Section -->
+    <section id="comparison">
+        <h2>Product Comparison</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Feature</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Wireless Headphones</td>
+                    <td>Noise Cancellation</td>
+                    <td>₹2,499</td>
+                </tr>
+                <tr>
+                    <td>Smart Watch</td>
+                    <td>Heart Rate Monitor</td>
+                    <td>₹3,999</td>
+                </tr>
+                <tr>
+                    <td>Gaming Mouse</td>
+                    <td>RGB Lighting</td>
+                    <td>₹1,899</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2">Average Tech Price</td>
+                    <td>₹2,799</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+</main>
+
+<aside id="offers">
+    <h3>Limited Offers</h3>
+    <p>🔥 <strong>Flash Sale:</strong> Get an extra 10% off on your first order with code <strong>WELCOME10</strong>.</p>
+    <hr>
+    <h3>Newsletter</h3>
+    <p>Sign up to receive weekly updates on the latest tech releases.</p>
+</aside>
+
+<footer>
+    <p>© 2026 Online Shopping Store. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
